@@ -16,7 +16,7 @@
             "Editor"
         ]
     },
-    "latest": "0.1.0",
+    "latest": "21.0.0",
     "versions": {
         "0.1.0": {
             "sources": [
@@ -105,6 +105,97 @@
                     {
                         "Id": "core",
                         "Version": "20.0.0"
+                    }
+                ]
+            }
+        },
+        "21.0.0": {
+            "sources": [
+                {
+                    "url": "https://github.com/Palm1r/nord-qtcreator/releases/download/v21.0.0/NordQtCreator-21.0.0-QtC21.0.0-Windows-x64.7z",
+                    "sha256": "1e210141f490fe6958f05792737782626b7a731f387575e27813701a0a665980",
+                    "platform": {
+                        "name": "Windows",
+                        "architecture": "x86_64"
+                    }
+                },
+                {
+                    "url": "https://github.com/Palm1r/nord-qtcreator/releases/download/v21.0.0/NordQtCreator-21.0.0-QtC21.0.0-Windows-arm64.7z",
+                    "sha256": "5a405909957958d1bf598b2ae60d34e14259672b03e27a154a6d1afe63e6781f",
+                    "platform": {
+                        "name": "Windows",
+                        "architecture": "arm64"
+                    }
+                },
+                {
+                    "url": "https://github.com/Palm1r/nord-qtcreator/releases/download/v21.0.0/NordQtCreator-21.0.0-QtC21.0.0-Linux-x64.7z",
+                    "sha256": "320b414a3acae45d7f02d1b93a31797b5a83c91ebc355cfcf9147e5205fad5f2",
+                    "platform": {
+                        "name": "Linux",
+                        "architecture": "x86_64"
+                    }
+                },
+                {
+                    "url": "https://github.com/Palm1r/nord-qtcreator/releases/download/v21.0.0/NordQtCreator-21.0.0-QtC21.0.0-Linux-arm64.7z",
+                    "sha256": "3b041eddd7cfec1311dc8fe448e18cea8c3d6a666ba1ecac5a3c314f0462db2e",
+                    "platform": {
+                        "name": "Linux",
+                        "architecture": "arm64"
+                    }
+                },
+                {
+                    "url": "https://github.com/Palm1r/nord-qtcreator/releases/download/v21.0.0/NordQtCreator-21.0.0-QtC21.0.0-macOS-universal.7z",
+                    "sha256": "e181fcda246119ca386c1f65777bd8a3d98aa3587f97e6630534442beba5e55e",
+                    "platform": {
+                        "name": "macOS",
+                        "architecture": "x86_64"
+                    }
+                },
+                {
+                    "url": "https://github.com/Palm1r/nord-qtcreator/releases/download/v21.0.0/NordQtCreator-21.0.0-QtC21.0.0-macOS-universal.7z",
+                    "sha256": "e181fcda246119ca386c1f65777bd8a3d98aa3587f97e6630534442beba5e55e",
+                    "platform": {
+                        "name": "macOS",
+                        "architecture": "arm64"
+                    }
+                }
+            ],
+            "metadata": {
+                "Id": "nordqtcreator",
+                "Name": "Nord Theme",
+                "Version": "21.0.0",
+                "CompatVersion": "21.0.0",
+                "Vendor": "Petr Mironychev",
+                "VendorId": "petrmironychev",
+                "Copyright": "(C) Petr Mironychev, Nord palette (C) 2016-present Sven Greb, Copyright (C) The Qt Company Ltd. and other contributors.",
+                "License": "MIT",
+                "Category": "Themes",
+                "Description": "Nord theme and editor color scheme for Qt Creator, based on the arctic Nord palette (https://www.nordtheme.com).",
+                "LongDescription": [
+                    "![Nord theme in Qt Creator](https://github.com/user-attachments/assets/306af5f4-fdf4-482c-8ed4-206c12962901)",
+                    "",
+                    "An arctic, north-bluish look for Qt Creator, built on the [Nord](https://www.nordtheme.com) palette: Polar Night backgrounds, Snow Storm text, Frost and Aurora accents, and the official Nord terminal colors.",
+                    "",
+                    "Four themes are installed — **Nord** and **Nord Light**, plus **Nord Fusion** and **Nord Light Fusion**, which paint the same colors through Qt's Fusion widget style so that the editor tab bar follows the theme as well. The light variants keep the Snow Storm background and darken the Frost and Aurora accents so they stay readable on white.",
+                    "",
+                    "Two matching editor color schemes come with them, following the conventions of the official Nord ports: keywords in Frost blue, strings in Aurora green, numbers in Aurora purple. The scheme is applied automatically when you select one of the Nord themes.",
+                    "",
+                    "![Nord Light](https://github.com/user-attachments/assets/a8e4a317-3e68-492e-9946-3c46dfacb925)",
+                    "",
+                    "![Nord editor color scheme](https://github.com/user-attachments/assets/ad10bebc-f41e-43a4-bcdc-66bceff38272)",
+                    "",
+                    "![Nord Fusion](https://github.com/user-attachments/assets/8cfb3bfb-b806-4094-bcb1-0d13e31cfc03)",
+                    "",
+                    "Nothing is switched on behind your back: the plugin only installs the theme files, and picking a theme stays your call — Preferences > Environment > Interface, then restart Qt Creator.",
+                    "",
+                    "The Nord palette is (C) 2016-present Sven Greb, MIT license."
+                ],
+                "Url": "https://github.com/Palm1r/nord-qtcreator",
+                "DocumentationUrl": "https://github.com/Palm1r/nord-qtcreator#readme",
+                "Dependencies": [
+                    {
+                        "Id": "core",
+                        "Version": "21.0.0"
                     }
                 ]
             }
