@@ -15,7 +15,7 @@
             "Code Folding"
         ]
     },
-    "latest": "1.1.0",
+    "latest": "21.0.0",
     "versions": {
         "0.9.1": {
             "sources": [
@@ -272,6 +272,95 @@
                     {
                         "Id": "languageclient",
                         "Version": "20.0.0"
+                    }
+                ]
+            }
+        },
+        "21.0.0": {
+            "sources": [
+                {
+                    "url": "https://github.com/Palm1r/qt-creator-sticky-scroll/releases/download/v21.0.0/StickyScroll-21.0.0-QtC21.0.0-Windows-x64.7z",
+                    "sha256": "cc09dd440fccb3432e2e39b731013f136af4dd269adc4d6780f32cfae6958182",
+                    "platform": {
+                        "name": "Windows",
+                        "architecture": "x86_64"
+                    }
+                },
+                {
+                    "url": "https://github.com/Palm1r/qt-creator-sticky-scroll/releases/download/v21.0.0/StickyScroll-21.0.0-QtC21.0.0-Windows-arm64.7z",
+                    "sha256": "e4175249e9a8509a43f7745eaa71507fd5b8bdaf7983a8650a831a40c5cbdd35",
+                    "platform": {
+                        "name": "Windows",
+                        "architecture": "arm64"
+                    }
+                },
+                {
+                    "url": "https://github.com/Palm1r/qt-creator-sticky-scroll/releases/download/v21.0.0/StickyScroll-21.0.0-QtC21.0.0-Linux-x64.7z",
+                    "sha256": "e14837550d68a827dc387b01a4da6fe590be6b94531f7709c8aa8d19523b7008",
+                    "platform": {
+                        "name": "Linux",
+                        "architecture": "x86_64"
+                    }
+                },
+                {
+                    "url": "https://github.com/Palm1r/qt-creator-sticky-scroll/releases/download/v21.0.0/StickyScroll-21.0.0-QtC21.0.0-Linux-arm64.7z",
+                    "sha256": "7f037d78e08fecf489648430ac8246a05153515974e946eccffcc9ee67f4d321",
+                    "platform": {
+                        "name": "Linux",
+                        "architecture": "arm64"
+                    }
+                },
+                {
+                    "url": "https://github.com/Palm1r/qt-creator-sticky-scroll/releases/download/v21.0.0/StickyScroll-21.0.0-QtC21.0.0-macOS-universal.7z",
+                    "sha256": "61fa1aa3dd8fb0b2f24819c340303ff472e83617a2ac4442a0baa44e0bb9f4d1",
+                    "platform": {
+                        "name": "macOS",
+                        "architecture": "x86_64"
+                    }
+                },
+                {
+                    "url": "https://github.com/Palm1r/qt-creator-sticky-scroll/releases/download/v21.0.0/StickyScroll-21.0.0-QtC21.0.0-macOS-universal.7z",
+                    "sha256": "61fa1aa3dd8fb0b2f24819c340303ff472e83617a2ac4442a0baa44e0bb9f4d1",
+                    "platform": {
+                        "name": "macOS",
+                        "architecture": "arm64"
+                    }
+                }
+            ],
+            "metadata": {
+                "Id": "stickyscroll",
+                "Name": "Sticky Scroll",
+                "Version": "21.0.0",
+                "CompatVersion": "21.0.0",
+                "Vendor": "Petr Mironychev",
+                "VendorId": "petrmironychev",
+                "Copyright": "(C) Petr Mironychev, Copyright (C) The Qt Company Ltd. and other contributors.",
+                "License": "MIT",
+                "Category": "Text Editor",
+                "Description": "Pins the enclosing scope headers (function, class, block, key, or heading) to the top of the editor while you scroll, so the surrounding context stays visible. Click a pinned line to jump to it.",
+                "LongDescription": [
+                    "![Sticky Scroll demo](https://github.com/user-attachments/assets/c7d105aa-b75f-493d-8bd7-10f8480c5b29)",
+                    "",
+                    "Keeps the code you are reading in context: the enclosing scope headers — function, class, block, key, or heading — stay pinned to the top of the editor as you scroll. Click a pinned line to jump straight to it.",
+                    "",
+                    "The pinned lines are derived from the document structure, chosen automatically per file type: code folding for C, C++, JavaScript/TypeScript, JSON, CMake, Python and any language whose highlighter folds; indentation for YAML; ATX heading levels for Markdown.",
+                    "",
+                    "Toggle the feature and set the maximum number of pinned lines on the Sticky Scroll page in the text editor settings."
+                ],
+                "Url": "https://github.com/Palm1r/qt-creator-sticky-scroll",
+                "DocumentationUrl": "https://github.com/Palm1r/qt-creator-sticky-scroll#readme",
+                "Dependencies": [
+                    {
+                        "Id": "core",
+                        "Version": "21.0.0"
+                    },
+                    {
+                        "Id": "texteditor",
+                        "Version": "21.0.0"
+                    },
+                    {
+                        "Id": "languageclient",
+                        "Version": "21.0.0"
                     }
                 ]
             }
