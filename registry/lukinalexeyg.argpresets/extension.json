@@ -1,0 +1,93 @@
+{
+    "$schema": "../../schema/extension.schema.json",
+    "info": {
+        "id": "argpresets",
+        "vendor_id": "lukinalexeyg",
+        "display_name": "ArgPresets",
+        "display_vendor": "lukinalexeyg",
+        "license": "open-source"
+    },
+    "latest": "21.0.0",
+    "versions": {
+        "21.0.0": {
+            "sources": [
+                {
+                    "url": "https://github.com/lukinalexeyg/ArgPresets/releases/download/v21.0.0/ArgPresets-21.0.0-Windows-x64.7z",
+                    "sha256": "fc776c50562343593e07b90fea50f79c33d011daff0d8b0c09459d8e8449bc78",
+                    "platform": {
+                        "name": "Windows",
+                        "architecture": "x86_64"
+                    }
+                },
+                {
+                    "url": "https://github.com/lukinalexeyg/ArgPresets/releases/download/v21.0.0/ArgPresets-21.0.0-Windows-arm64.7z",
+                    "sha256": "a667595431edcd801037e4470854ed0f2ba3a963bc75302edd6745151b91cc08",
+                    "platform": {
+                        "name": "Windows",
+                        "architecture": "arm64"
+                    }
+                },
+                {
+                    "url": "https://github.com/lukinalexeyg/ArgPresets/releases/download/v21.0.0/ArgPresets-21.0.0-Linux-x64.7z",
+                    "sha256": "bf71481078f371b808cedf25b9f6fa412f47aa46a26dd83a2f7af4a198e73003",
+                    "platform": {
+                        "name": "Linux",
+                        "architecture": "x86_64"
+                    }
+                },
+                {
+                    "url": "https://github.com/lukinalexeyg/ArgPresets/releases/download/v21.0.0/ArgPresets-21.0.0-Linux-arm64.7z",
+                    "sha256": "2c7898b529c0ff95cb55ef42ff7bccc6e27643ce0c5c2f0676f81c3c724ea95a",
+                    "platform": {
+                        "name": "Linux",
+                        "architecture": "arm64"
+                    }
+                },
+                {
+                    "url": "https://github.com/lukinalexeyg/ArgPresets/releases/download/v21.0.0/ArgPresets-21.0.0-macOS-universal.7z",
+                    "sha256": "6e3b034e42b8cceada1a76a655f1230c0c0807a5ce3a8e0f1d73e484864be61e",
+                    "platform": {
+                        "name": "macOS",
+                        "architecture": "x86_64"
+                    }
+                },
+                {
+                    "url": "https://github.com/lukinalexeyg/ArgPresets/releases/download/v21.0.0/ArgPresets-21.0.0-macOS-universal.7z",
+                    "sha256": "6e3b034e42b8cceada1a76a655f1230c0c0807a5ce3a8e0f1d73e484864be61e",
+                    "platform": {
+                        "name": "macOS",
+                        "architecture": "arm64"
+                    }
+                }
+            ],
+            "metadata": {
+                "Id": "argpresets",
+                "Name": "ArgPresets",
+                "Version": "21.0.0",
+                "CompatVersion": "21.0.0",
+                "Vendor": "lukinalexeyg",
+                "VendorId": "lukinalexeyg",
+                "Copyright": "(C) 2026 lukinalexeyg",
+                "License": "MIT",
+                "Description": "Named command-line argument presets for Qt Creator run configurations.",
+                "LongDescription": [
+                    "Save and switch named argument lines next to Command line arguments on Projects → Run Settings.",
+                    "Optional templates fill {placeholders} before writing into Arguments.",
+                    "Presets are stored per project."
+                ],
+                "Url": "https://github.com/lukinalexeyg/ArgPresets",
+                "DocumentationUrl": "https://github.com/lukinalexeyg/ArgPresets#readme",
+                "Dependencies": [
+                    {
+                        "Id": "core",
+                        "Version": "21.0.0"
+                    },
+                    {
+                        "Id": "projectexplorer",
+                        "Version": "21.0.0"
+                    }
+                ]
+            }
+        }
+    }
+}
