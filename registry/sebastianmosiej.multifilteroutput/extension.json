@@ -1,0 +1,90 @@
+{
+    "$schema": "../../schema/extension.schema.json",
+    "info": {
+        "id": "multifilteroutput",
+        "vendor_id": "sebastianmosiej",
+        "display_name": "MultiFilterOutput",
+        "display_vendor": "Sebastian Mosiej",
+        "license": "open-source"
+    },
+    "latest": "1.0.0",
+    "versions": {
+        "1.0.0": {
+            "sources": [
+                {
+                    "url": "https://github.com/SebastianMosiej/MultiFilterOutput/releases/download/v1.0.0/MultiFilterOutput-1.0.0-QtCreator21.0.0-Windows-x64.7z",
+                    "sha256": "d9de7c830ffc5bd8250dc9089c204c3f92be469c39dbcbb1232d660310a1ae98",
+                    "platform": {
+                        "name": "Windows",
+                        "architecture": "x86_64"
+                    }
+                },
+                {
+                    "url": "https://github.com/SebastianMosiej/MultiFilterOutput/releases/download/v1.0.0/MultiFilterOutput-1.0.0-QtCreator21.0.0-Linux-x64.7z",
+                    "sha256": "81e158423a6414a4f4cb8edbdfdcbd4ceedb2b755736313e754271221ceba5e9",
+                    "platform": {
+                        "name": "Linux",
+                        "architecture": "x86_64"
+                    }
+                }
+            ],
+            "metadata": {
+                "Id": "multifilteroutput",
+                "Name": "MultiFilterOutput",
+                "Version": "1.0.0",
+                "CompatVersion": "1.0.0",
+                "VendorId": "sebastianmosiej",
+                "Vendor": "Sebastian Mosiej",
+                "Copyright": "(C) 2026 Sebastian Mosiej",
+                "License": "MIT",
+                "Category": "Utilities",
+                "Tags": [
+                    "Output",
+                    "Application Output",
+                    "Filter",
+                    "Regex",
+                    "Logging",
+                    "Run"
+                ],
+                "Description": "Splits application output into tabs by text/regex patterns.",
+                "LongDescription": [
+                    "# MultiFilterOutput",
+                    "",
+                    "Splits a running application's console output into separate tabs by user-defined text or regex patterns, so you can watch just the `ERROR` lines, just one subsystem's logging, or everything except the noisy `DEBUG` chatter, without losing the full unfiltered log.",
+                    "",
+                    "## Features",
+                    "",
+                    "- **Pattern Library**: named plain-text or regex filters with case sensitivity, invert, whole words, exclusions, context lines and a tab color.",
+                    "- **Per-run-configuration selection**: pick which patterns apply to each run configuration under *Run Settings > Output Filters*.",
+                    "- **Project-shared patterns**: commit `.qtcreator/multifilteroutput-patterns.json` and the whole team gets them.",
+                    "- **Live match counts** in every tab label, an **All** tab with the full log and an **Unmatched** tab for whatever no pattern took.",
+                    "- **Click-to-jump** from a filtered line to its context in **All**, and **click-to-open** file references (QML, compiler, Qt Test, sanitizer, Python) in the editor.",
+                    "- **Continuation-line grouping** keeps stack traces with the error that started them.",
+                    "- Find, F6 / Shift+F6 match stepping, quick filter, timestamps, synced zoom, copy and save.",
+                    "- Keeps up with output floods and switches off regexes that are too slow.",
+                    "",
+                    "## Getting started",
+                    "",
+                    "The plugin is disabled by default. Enable it in **Help > About Plugins**, restart Qt Creator, then define patterns under **Preferences > MultiFilterOutput > Pattern Library**. A set of starter patterns (errors, warnings, QML messages, assertions, Qt Test failures) is offered on first use."
+                ],
+                "Url": "https://github.com/SebastianMosiej/MultiFilterOutput",
+                "DocumentationUrl": "https://github.com/SebastianMosiej/MultiFilterOutput#readme",
+                "DisabledByDefault": true,
+                "Dependencies": [
+                    {
+                        "Id": "core",
+                        "Version": "21.0.0"
+                    },
+                    {
+                        "Id": "projectexplorer",
+                        "Version": "21.0.0"
+                    },
+                    {
+                        "Id": "texteditor",
+                        "Version": "21.0.0"
+                    }
+                ]
+            }
+        }
+    }
+}
