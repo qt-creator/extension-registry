@@ -1,0 +1,94 @@
+{
+    "$schema": "../../schema/extension.schema.json",
+    "info": {
+        "id": "copilotrs",
+        "vendor_id": "timblechmann",
+        "display_name": "CopilotRs",
+        "display_vendor": "Tim Blechmann",
+        "license": "open-source"
+    },
+    "latest": "0.2.0",
+    "versions": {
+        "0.2.0": {
+            "sources": [
+                {
+                    "url": "https://github.com/timblechmann/qt-creator-copilot-rs/releases/download/v0.2.0/CopilotRs-21.0.1-Windows-x64.7z",
+                    "sha256": "7afbe940053c7b54e954b88d023d1d41faf8789041c80b03b37d5530e9056a9d",
+                    "platform": {
+                        "name": "Windows",
+                        "architecture": "x86_64"
+                    }
+                },
+                {
+                    "url": "https://github.com/timblechmann/qt-creator-copilot-rs/releases/download/v0.2.0/CopilotRs-21.0.1-Windows-arm64.7z",
+                    "sha256": "658a284e3926bdc80dba9e0775e0d55456ce009be448e251d5a6251e42853e5f",
+                    "platform": {
+                        "name": "Windows",
+                        "architecture": "arm64"
+                    }
+                },
+                {
+                    "url": "https://github.com/timblechmann/qt-creator-copilot-rs/releases/download/v0.2.0/CopilotRs-21.0.1-Linux-x64.7z",
+                    "sha256": "d1a9916010b17b30011dd8f3c9ecd625d7984b8df17abceb06d8f74f0c2ccad0",
+                    "platform": {
+                        "name": "Linux",
+                        "architecture": "x86_64"
+                    }
+                },
+                {
+                    "url": "https://github.com/timblechmann/qt-creator-copilot-rs/releases/download/v0.2.0/CopilotRs-21.0.1-Linux-arm64.7z",
+                    "sha256": "8efe88176b4d26ad572a9933f45e5d654ed82bd360a01f153e75790569fd2367",
+                    "platform": {
+                        "name": "Linux",
+                        "architecture": "arm64"
+                    }
+                },
+                {
+                    "url": "https://github.com/timblechmann/qt-creator-copilot-rs/releases/download/v0.2.0/CopilotRs-21.0.1-macOS-universal.7z",
+                    "sha256": "b32b79a4eb04be5162263c9ccebfdcc4d5ef6fd6f08fd02196ec399957cb2079",
+                    "platform": {
+                        "name": "macOS",
+                        "architecture": "x86_64"
+                    }
+                },
+                {
+                    "url": "https://github.com/timblechmann/qt-creator-copilot-rs/releases/download/v0.2.0/CopilotRs-21.0.1-macOS-universal.7z",
+                    "sha256": "b32b79a4eb04be5162263c9ccebfdcc4d5ef6fd6f08fd02196ec399957cb2079",
+                    "platform": {
+                        "name": "macOS",
+                        "architecture": "arm64"
+                    }
+                }
+            ],
+            "metadata": {
+                "Id": "copilotrs",
+                "Name": "CopilotRs",
+                "Version": "0.2.0",
+                "CompatVersion": "21.0.0",
+                "Experimental": true,
+                "VendorId": "timblechmann",
+                "Vendor": "Tim Blechmann",
+                "Copyright": "(C) Tim Blechmann; Copyright (C) The Qt Company Ltd. and other contributors.",
+                "License": "GNU General Public License Usage\n\nThis plugin may be used under the terms of the GNU General Public License version 3 as published by the Free Software Foundation with exceptions as appearing in the file LICENSE.GPL3-EXCEPT included in the packaging of this plugin. Please review the following information to ensure the GNU General Public License requirements will be met: https://www.gnu.org/licenses/gpl-3.0.html.",
+                "Description": "GitHub Copilot in the code editor: a fork of the Qt Creator plugin with a Rust agent and next edit suggestions.",
+                "LongDescription": "A fork of Qt Creator's Copilot plugin, with the agent rewritten in Rust and added features.\n\n## Added features\n\n- **Next edit suggestions**: previews the change likely to follow your edits, also elsewhere in the file, and follows up on renames\n- **More context**: diagnostics, recent edits, similar code from open files and the matching header or source file\n- **Faster suggestions**: streamed replies, caching and prefetching\n- **Settings**: choice of completion model and display delay\n- **No Node.js**: a small native agent replaces the Copilot language server\n\n## You also need\n\n- An active GitHub Copilot [subscription](https://github.com/features/copilot)\n",
+                "Url": "https://github.com/timblechmann/qt-creator-copilot-rs",
+                "DocumentationUrl": "https://github.com/timblechmann/qt-creator-copilot-rs",
+                "Dependencies": [
+                    {
+                        "Id": "core",
+                        "Version": "21.0.1"
+                    },
+                    {
+                        "Id": "projectexplorer",
+                        "Version": "21.0.1"
+                    },
+                    {
+                        "Id": "texteditor",
+                        "Version": "21.0.1"
+                    }
+                ]
+            }
+        }
+    }
+}
